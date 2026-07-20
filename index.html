@@ -1,0 +1,622 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">	
+	<title></title>
+	<link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
+<style>
+	*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* TOP SECTION */
+
+.w{
+    width:100%;
+    height:310px;
+    background: #997e67;
+    
+    position:relative;
+}
+
+.bg-img{
+    position:absolute;
+    left:85px;
+    top:55px;
+}
+
+.bg-img img{
+    margin-left: 50px;
+    width:330px;
+    height:330px;
+    transition:0.5s;
+	background-size: cover;
+}
+
+.bg-img img:hover{
+    transform:scale(1.03);
+}
+
+.ra h1{
+    position:absolute;
+    /* top:210px; */
+    left:165px;
+	top: 315px;
+    font-family:Arial;
+    font-size:60px;
+	color: white;
+}
+
+.p{
+    position:absolute;
+    right:0px;
+    top:85px;
+    width:730px;
+    font-size:24px;
+	letter-spacing: 0.3cqmin;
+    line-height:24px;
+	font-family: arial;
+    color:rgba(255, 255, 255, 0.762);
+}
+.p p {
+	text-align: center;
+}
+
+.p a{
+    color:#49352c;
+    text-decoration:none;
+}
+
+/* BLACK SECTION */
+
+.e{
+    width:100%;
+    background:#66493d ;
+    color:white;
+    padding-top:180px;
+	padding-left: 100px;
+    padding-bottom:40px;
+}
+
+.d{
+    width:90%;
+    margin:auto;
+    padding-left:40px;
+}
+
+.d h1{
+    font-size:75px;
+    font-family:Arial;
+}
+
+.d h5{
+    font-size:19px;
+    margin-top:8px;
+    font-family:"Courier New";
+}
+
+.d p{
+    font-size:16px;
+    line-height:20px;
+    margin-top:20px;
+}
+
+.d a{
+    color:white;
+}
+
+.d button{
+    padding-left: 20px;
+	padding-right: 20px;
+	padding-top: 12px;
+	padding-bottom: 12px;
+    margin-top:20px;
+    background:#997e67;
+    border:1px solid #997e67;
+    cursor:pointer;
+}
+
+.d button:hover{
+    background:#997e67;
+	padding-left: 22px;
+	padding-right: 22px;
+	padding-top: 14px;
+	padding-bottom: 14px;
+}
+
+/* IMAGE GRID */
+
+.bg-imge,
+.bg-im,
+.bg-i{
+    width:100%;
+    text-align:center;
+    /* margin-top:8px; */
+	margin-right: 50px;
+}
+
+.bg-imge img,
+.bg-im img,
+.bg-i img{
+	
+    width:290px;
+    height:290px;
+    object-fit:cover;
+    margin:4px;
+}
+
+
+/* IMAGE FOOTER */
+
+.IM{
+    text-align:center;
+    margin-top:20px;
+    color: white;
+}
+
+.IM a{
+    color:#997e67;
+}
+
+.IM button{
+    
+    padding:10px 18px;
+    position:static;
+    margin-top:12px;
+    margin-left:0;
+    color:white;
+    background:#997e67;
+    border:1px solid #997e67;
+    cursor:pointer;
+
+}
+.IM button:hover{
+    
+    position: absolute;
+    padding:14px 20px;
+}
+/* CONTACT SECTION */
+
+.b{
+    width:100%;
+    
+    height:300px;
+    background:#997e67;
+    position:relative;
+}
+
+.ll{
+    
+    position:absolute;
+    left:40px;
+    top:-25px;
+}
+
+.ll input{
+    width:360px;
+    margin-bottom:15px;
+    background:#997e67;
+    border:none;
+    color: white;
+    border-bottom:1px solid black;
+    padding:6px;
+    margin-left: 40px;
+}
+
+.in input{
+    width:360px;
+
+}
+.ne {
+    position: absolute;
+    top: 200px;
+}
+.ne input{
+    width:360px;
+    color: white;
+    margin-left: 40px;
+}
+
+.ne button{
+    padding: 8px 18px 8px 18px;
+    margin-top:10px;
+    background:#997e67;
+     margin-left: 40px;
+    border:1px solid black;
+    cursor:pointer;
+}
+.ne button:hover{
+    padding: 9px 19px 9px 19px;
+    background-color: #66493d;
+    color:white;
+
+}
+.con{
+    position:absolute;
+    right:80px;
+    top:40px;
+}
+
+.con h1{
+    font-size: 45px;
+    letter-spacing: 0.6cqmin;
+    /* font-weight: 90; */
+    margin-bottom:15px;
+    color: white;
+}
+
+.con a{
+    font-size:20px;
+    margin-right:15px;
+    margin-bottom:20px;
+    color: #66493d;
+    margin-left: 19px;
+    text-decoration: none;
+    
+}
+.con i{
+    font-size:20px;
+    margin-right:15px;
+    margin-bottom:20px;
+    color: #66493d;
+    margin-left: 17px;
+    text-decoration: none;
+    
+}
+.con p{
+    display:block;
+    text-decoration:none;
+    color:rgb(255, 255, 255);
+    margin-bottom: 0px;
+    margin-left: 30px;
+    font-size: 20px;
+    letter-spacing: 1cqmin;
+    /* margin-top:8px; */
+}
+
+.back {
+	background-color: #66493d;
+}
+/* =========================
+   RESPONSIVE MEDIA QUERIES
+========================= */
+
+/* Laptop */
+@media (max-width: 1200px) {
+
+    .p{
+        width:55%;
+        right:20px;
+    }
+
+    .bg-img{
+        left:30px;
+    }
+
+    .d h1{
+        font-size:60px;
+    }
+}
+
+/* Tablet */
+@media (max-width: 992px){
+
+    .w{
+        height:auto;
+        padding:100px 20px 40px;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .bg-img,
+    .p,
+    .ra h1{
+        position:static;
+    }
+
+    .bg-img img{
+        width:280px;
+        height:280px;
+    }
+
+    .ra h1{
+        text-align:center;
+        font-size:50px;
+        margin-top:20px;
+    }
+
+    .p{
+        width:100%;
+        text-align:center;
+        margin-top:20px;
+        font-size:20px;
+        line-height:1.6;
+    }
+
+    .e{
+        padding:100px 20px 40px;
+    }
+
+    .d{
+        width:100%;
+        padding-left:0;
+        text-align:center;
+    }
+
+    .bg-imge,
+    .bg-im,
+    .bg-i{
+        display:flex;
+        justify-content:center;
+        flex-wrap:wrap;
+        margin-right:0;
+    }
+
+    .con{
+        position:static;
+        text-align:center;
+        margin-top:30px;
+    }
+
+    .ll{
+        position:static;
+        width:100%;
+        text-align:center;
+    }
+
+    .b{
+        height:auto;
+        padding:30px 20px;
+    }
+
+    .IM button{
+        position:static;
+        margin-left:0;
+    }
+
+    .ne{
+        position:static;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px){
+
+    .bg-img img{
+        width:220px;
+        height:220px;
+    }
+
+    .ra h1{
+        font-size:38px;
+    }
+
+    .p{
+        font-size:18px;
+    }
+
+    .d h1{
+        font-size:42px;
+    }
+
+    .d h5{
+        font-size:16px;
+    }
+
+    .bg-imge img,
+    .bg-im img,
+    .bg-i img{
+        width:95%;
+        height:auto;
+    }
+
+    .ll input,
+    .in input,
+    .ne input{
+        width:100%;
+        margin-left:0;
+    }
+
+    .ne button{
+        margin-left:0;
+        /* width:0%; */
+         padding:14px 20px;
+    }
+
+    .con h1{
+        font-size:32px;
+    }
+
+    .con p{
+        font-size:16px;
+        margin-left:0;
+        letter-spacing:normal;
+    }
+    
+}
+
+/* Small Mobile */
+@media (max-width: 480px){
+
+    .navbar-brand{
+        font-size:18px;
+    }
+
+    .bg-img img{
+        width:180px;
+        height:180px;
+    }
+
+    .ra h1{
+        font-size:30px;
+    }
+
+    .p{
+        font-size:16px;
+    }
+
+    .d h1{
+        font-size:32px;
+    }
+
+    .d p{
+        font-size:14px;
+        line-height:1.6;
+    }
+
+    .d button,
+    .IM button{
+        width:100%;
+    }
+}
+@media (max-width:768px){
+
+    .ra h1{
+        position:static;
+        text-align:center;
+        margin-top:15px;
+        font-size:35px;
+        color:white;
+    }
+
+}
+
+</style>
+</head>
+<body>
+
+	<nav class="navbar navbar-dark " style="background-color:#66493d;" >
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#" style="cursor: pointer; margin-left: 20px; color: #ffffff;"> 📸Photography </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end " style="background-color: #997e67; color: rgb(0, 0, 0);"  tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Portfolio</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="firstweb.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              more
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex mt-3" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-success" style="background-color: #4b2b33;" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</nav>
+
+	<div class="w">
+        	<div class="bg-img"><img src="amireza-mirhosseini-GtnGwb_i4Y4-unsplash.jpg" ></div>
+            <div class="ra"><h1> <span>PORTFO</span>LIO</h1></div>
+
+		<div class="p">
+			<p>professional designer combines his <br> photography degree with his marketing<br>  degree to find the right balance between<br>  creativity and commercial sense. vincent is an <br> experienced all round photographer and <br> moved to stining  the end of 2017<br>  image from 
+				<a href="#">freepic</a><br><br>
+				  <a href="#" style="text-decoration: none; font-size: 50px; "><b>></b></a>  
+				</p></div>
+		<!-- <div class="bg-img"><img src="amireza-mirhosseini-GtnGwb_i4Y4-unsplash.jpg" ></div> -->
+		<!-- <div class="ra"><h1> <span>PORTFO</span>LIO</h1></div> -->
+		
+	</div>
+	
+	<div class="e">
+	<div class="d"> <h1>design</h1>
+		<h5>outside, tasty on the inside.</h5>
+		<p>lorem losum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor<br><br>
+		insididunt ut labore a doiore magna aliqua sit amet telles cras adipiscing enim. Ut<br><br>
+	    porttitor leo a diam solicitudin. Turpis in eu mi bibendum neque egestas congue<br><br>
+	    <a href="#">quisque egestas</a> Viverra adipscing at in tellus integer. </p><br>
+	    <button>LEARN MORE</button></div><br><br><br>
+		</div>
+		<div class="back">
+	    <div class="bg-imge">
+	    	<img src="112.jpg" >
+	    	<img src="113.jpg" >
+	    	<img src="115.jpg" >
+	    </div>
+	    <div class="bg-im">
+	<img src="114.jpg" >
+<img src="116.jpg" >
+<img src="117.jpg" >
+	    </div>
+	    <div class="bg-i">
+	    	<img src="118.jpg" >
+	    	<img src="119.jpg" >
+	    	<img src="120.jpg" >
+	    </div>
+	    <div class="IM"><p>images from <a href="#"> freepk</a> </p>
+	    <br><button>LEARN MORE</button> </div>
+<br><br><br>
+</div>
+
+	<div class="b">
+		
+		<div class="ll">
+		<br><br><br>
+			<input type="text" value="Enter your name" name=""><br>
+			<div class="in">
+			<input type="text" value="Enter yourpassword" name=""></div><br><br><br>
+			<div class="ne">
+			<input type="text" name=""><br>
+			<button>SUBMENT</button>
+			</div>
+			
+
+	
+	</div>
+
+	<div class="con">
+		<h1>CONTACT US</h1>
+		<a href=""><i class="fa-brands fa-twitter"></i>
+		<i class="fa-brands fa-facebook-f"></i>
+		<i class="fa-brands fa-instagram"></i>
+		<i class="fa-brands fa-whatsapp"></i></a>
+
+
+
+		<p href="#">1 (234) 567-891</p>
+		<p href="#">1 (234) 897-654</p>
+	</div>
+		
+
+
+
+
+	</div>
+<!-- <div class="ra"><h1> <span>PORTFO</span>LIO</h1></div> -->
+
+<script> src="	https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" </script>
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js" integrity="sha384-oBqDVmMz9ATKxIep9tiCxS/Z9fNfEXiDAYTujMAeBAsjFuCZSmKbSSUnQlmh/jp3" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.min.js" integrity="sha384-cuYeSxntonz0PPNlHhBs68uyIAVpIIOZZ5JqeqvYYIcEL727kskC66kF92t6Xl2V" crossorigin="anonymous"></script>
+</body>
+</html>
